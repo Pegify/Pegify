@@ -1,8 +1,8 @@
-version: 3.15.2-beta.2
+version: 3.15.2-beta.3
 files:
-  - url: https://github.com/Pegify/Pegify/releases/download/pda-beta-3.15.2-beta.2/Pegify-3.15.2-beta.2-arm64.zip
-    sha512: 374jMgwNzNJ7DYkKx4zezutgD7DnwQ6B+krxUiMIOw3AgMuJsuQL3Yr573n8QO0MPbdzz9Hqk+gEUB72GSNitw==
-    size: 191536682
-path: Pegify-3.15.2-beta.2-arm64.zip
-sha512: 374jMgwNzNJ7DYkKx4zezutgD7DnwQ6B+krxUiMIOw3AgMuJsuQL3Yr573n8QO0MPbdzz9Hqk+gEUB72GSNitw==
-releaseDate: 2026-11-28T05:55:01.973Z
+  - url: https://github.com/Pegify/Pegify/releases/download/pda-beta-3.15.2-beta.3/Pegify-3.15.2-beta.3-arm64.zip
+    sha512: CgDnMouXxfSDt9nG989eaFJy/vKUG1pQmgXhE8BBFldPc8i3IPG/RekQ9vFj/3cJAqei9mKpV/gkcXJ/Kx08fw==
+    size: 191637242
+path: Pegify-3.15.2-beta.3-arm64.zip
+sha512: CgDnMouXxfSDt9nG989eaFJy/vKUG1pQmgXhE8BBFldPc8i3IPG/RekQ9vFj/3cJAqei9mKpV/gkcXJ/Kx08fw==
+releaseDate: 2026-12-02T16:25:48.553Z
